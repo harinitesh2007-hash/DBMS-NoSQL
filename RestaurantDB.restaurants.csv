@@ -1,0 +1,6 @@
+_id,restaurant_id,name,borough,cuisine,address.building,address.street,address.zipcode,grades[0].grade,grades[1].grade,grades[0].score,grades[1].score
+6b0ce6f266fe73efddcd3e58,R101,Spice Hub,Bronx,Indian,10,Main Road,10021,A,B,5,8
+6b0ce6f266fe73efddcd3e59,R102,Pizza Corner,Queens,Italian,20,Park Street,10045,A,B,12,15
+6b0ce6f266fe73efddcd3e5a,R103,Burger King,Brooklyn,American,30,Lake Road,11225,A,A,4,6
+6b0ce6f266fe73efddcd3e5b,R104,Dragon House,Manhattan,Chinese,40,Green Street,10067,B,A,9,7
+6b0ce6f266fe73efddcd3e5c,R105,Sweet Bakery,Bronx,Bakery,50,High Road,10462,A,B,3,11
