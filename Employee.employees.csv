@@ -1,0 +1,6 @@
+_id,EmpId,Name,Age,Dept,Salary,EmailId
+6b0cf8234d1480216a938c03,10,RAHUL,25,IT,65000,newrahul@gmail.com
+6b0cf8234d1480216a938c04,11,FEM,30,HR,45000,abc@gmail.com
+6b0cf8234d1480216a938c05,12,PRIYA,28,IT,80000,priya@gmail.com
+6b0cf8234d1480216a938c06,13,KIRAN,35,HR,55000,kiran@gmail.com
+6b0cf8234d1480216a938c07,14,ARJUN,40,Finance,35000,arjun@gmail.com
